@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Computer Science Student (L3 - IAGE)
+- 🎓 Computer Science Student (IAGE)
 - 🌍 Based in Dakar, Senegal 🇸🇳
 - 💻 Interested in Backend Development & Software Engineering
 - 🚀 Passionate about building applications and solving problems

@@ -12,12 +12,13 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Computer Science student at **ISI Keur Massar**
-- 🌍 Based in **Dakar, Senegal**
-- 💻 Interested in Web Development, Software Engineering & Mobile Development
-- 🚀 Building projects and continuously improving my programming skills
-- 🔭 Currently exploring Java, PHP, JavaScript and application development
-- 🌐 Portfolio: [l4tyr.netlify.app](https://l4tyr.netlify.app)
+- 🎓 L3 Computer Science Student (IAGE)
+- 🌍 Based in Dakar, Senegal 🇸🇳
+- 💻 Interested in Backend Development & Software Engineering
+- ☕ Currently learning Advanced Java, C# and Backend Development
+- ⚙️ Exploring DevOps, Cloud Services & Modern Technologies
+- 🚀 Always learning, building and improving my skills
+- 🌐 Portfolio: https://l4tyr.netlify.app
 
 ### 🛠️ Tech Stack
 

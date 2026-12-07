@@ -71,17 +71,6 @@
 **📚 Gestioncom**
 - Academic project involving application development with Java.
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=l4tyr&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=l4tyr&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=l4tyr&theme=tokyonight&hide_border=true"/>
-</p>
-
 ### 🤝 Connect With Me
 
 <p>
@@ -99,17 +88,3 @@
   <i>"Great things are built one line of code at a time."</i> 🚀
 </p>
 
-<!--
-**l4tyr/l4tyr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
